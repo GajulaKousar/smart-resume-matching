@@ -1,0 +1,5 @@
+azure-functions==1.21.3
+azure-ai-formrecognizer==3.3.3
+google-genai==0.3.0
+azure-cosmos==4.7.0
+azure-storage-blob==12.24.0

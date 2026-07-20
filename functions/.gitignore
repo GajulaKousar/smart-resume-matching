@@ -1,0 +1,13 @@
+# Azure Functions local settings (contains secrets — never commit)
+local.settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Azure Functions Core Tools
+bin/
+obj/
+.python_packages/
